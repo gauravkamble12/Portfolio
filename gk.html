@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0px;
+            padding: 0px;
+        }
+        .main{
+            background-color: blue;
+            height:max-content;
+            width:100%;
+        }
+        .header{
+            width:100%;
+            display:flex;
+            height:80px;
+            align-items: center;
+            justify-content: space-between;
+            background-color:blueviolet;
+            padding:0px 10px;
+            position:fixed;
+        }
+        .img1{
+            height:60px;
+            width:60px;
+            border-radius: 20px;
+            transition: transform 1.2s ease-in, box-shadow 1.2s ease-in;
+        }
+
+        .img1:hover{
+            transform: scale(1.2);
+            box-shadow: 2px 2px 0 red;
+        }
+        .img2{
+            width:50px;
+            height:50px;
+            border-radius: 50%;
+            transition: transform 1.2s ease-in;
+        }
+        .img2:hover{
+            transform: scale(1.2);
+        }
+        .mainpart{
+            padding-top:50px ;
+            height:400px;
+            width:100%;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            gap:40px;
+            padding-top: 100px;
+        }
+        .para{
+            height:150px;
+            width:150px;
+            border:2px solid red;
+            border-radius: 15px;
+        }
+        .img3{
+            height:150px;
+            width:150px;
+            border-radius: 15px;
+            object-fit: cover;
+        }
+        .menu-btn{
+            font-size:30px;
+            cursor:pointer;
+            display:none;
+        }
+
+        .nav{
+            display:flex;
+            gap:15px;
+        }
+        @media (max-width: 670px) {
+        .mainpart{
+            height: max-content;
+            background-color: blue;
+        }
+         .menu-btn{
+        display:block;
+        }
+        .text-college{
+            font-size: small;
+        }
+
+        .nav{
+            display:none;
+            position:absolute;
+            top:80px;
+            right:10px;
+            background:white;
+            flex-direction:column;
+            padding:10px;
+            border-radius:10px;
+        }
+
+        .nav.show{
+            display:flex;
+        }
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="header">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.Lh_CdHYC8SBh6qUXcBN1OwHaHa?pid=Api&h=220&P=0" alt="college-logo" class="img1">
+            <h1 class="text-college">Dr dy patil college of Engineering and innovation</h1>
+            <div class="menu-btn" onclick="toggleMenu()">☰</div>
+            <div class="nav" id="navMenu">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.jXjJQ8S-AOwdENlB11KSdQAAAA?pid=Api&h=220&P=0" alt="NAAC LOGO" class="img2">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.KH7aiinN12uNA_OQZCCxfwHaHa?pid=Api&h=220&P=0" alt="form" class="img2">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.L-FQrJaJLbcAaCOJC2KVsQHaHa?pid=Api&h=220&P=0" alt="notification" class="img2">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.wQCCi4tfGhZMw-rFB3aLsgHaHa?pid=Api&h=220&P=0" alt="setting" class="img2">
+            <a href="form.html"><img src="https://tse2.mm.bing.net/th/id/OIP.bJpr9jpclIkXQT-hkkb1KQHaHa?pid=Api&h=220&P=0" alt="profile"class="img2"></a>
+            </div>
+        </div>
+        <div class="mainpart">
+            <div>
+            <p class="para">
+                <img class="img3"src="https://tse2.mm.bing.net/th/id/OIP.HDwsEuf5FNRnFbHZK1jmJgHaE8?pid=Api&h=220&P=0" alt="admission">
+                <p>Admission</p>
+            </p>
+            </div>
+            <div>
+            <p class="para">
+                <img class="img3"src="https://tse2.mm.bing.net/th/id/OIP.pCQZYoPjfhSAYVLJ8i7KXAHaHa?pid=Api&h=220&P=0" alt="admission">
+                <p>Payment</p>
+            </p>
+            </div>
+            <div>
+            <p class="para">
+                <img class="img3"src="https://tse1.mm.bing.net/th/id/OIP.ny0wP7khvaFW4Wcaa9wjHwHaEK?pid=Api&h=220&P=0" alt="admission">
+                <p>Exam center</p>
+            </p>
+            </div>
+            <div>
+            <p class="para">
+                <img class="img3"src="https://tse3.mm.bing.net/th/id/OIP.evd_8D4nWlO9cguTIvKj9wHaHa?pid=Api&h=220&P=0" alt="admission">
+                <p>Scholarship center</p>
+            </p>
+            </div>
+            <div>
+            <p class="para">
+                <img class="img3"src="https://tse3.mm.bing.net/th/id/OIP.dPEEXF9ANBMQehUweO5XVgHaFt?pid=Api&h=220&P=0" alt="admission">
+                <p>Result</p>
+            </p>
+            </div>
+            <div>
+            <p class="para">
+                <img class="img3"src="https://tse2.mm.bing.net/th/id/OIP.aUsfRCChVpRDTJxURHjVMAHaE7?pid=Api&h=220&P=0" alt="admission">
+                <p>Classroom</p>
+            </p>
+            </div>
+            <div>
+            <p class="para">
+                <img class="img3"src="https://tse3.mm.bing.net/th/id/OIP.7pEF3mwQhiO6689w8xbAkQHaDt?pid=Api&h=220&P=0" alt="admission">
+                <p>Student details</p>
+            </p>
+            </div>
+            <div>
+            <p class="para">
+                <img class="img3"src="https://tse4.mm.bing.net/th/id/OIP.8kyPBWDM-IGLWOyqHXxeXwHaCh?pid=Api&h=220&P=0" alt="admission">
+                <p>College info</p>
+            </p>
+            </div>
+        </div>
+    </div>
+    <section class="footer" style="text-align: center; padding-top: 50px; background-color: purple; height:200px;">
+        <p>All rights reserved by gk</p>
+    </section>
+    <script>
+        function toggleMenu(){
+            document.getElementById("navMenu").classList.toggle("show");
+        }
+    </script>
+</body>
+</html>
